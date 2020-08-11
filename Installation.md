@@ -1,11 +1,17 @@
-# Create a new project
+### Requirements
+
+* PHP 7.2+
+* Web server with URL rewriting
+* [Composer](https://getcomposer.org/)
+
+### Create a new project
 
 Simply use the [Composer](https://getcomposer.org/)'s `create-project` command :
 ```
 composer create-project borschphp/skeleton borsch
 ```
 
-# Test it out
+### Test it
 
 Run this command to start a local server : 
 ```
