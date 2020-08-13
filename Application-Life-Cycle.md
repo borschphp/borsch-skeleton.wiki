@@ -27,7 +27,7 @@ The application is loaded from the container so its dependencies are automatical
 The pipeline and routes are then defined.  
 The [PSR-15 Request Handler](https://www.php-fig.org/psr/psr-15/) is then run to return a [PSR-7 ResponseInterface](https://www.php-fig.org/psr/psr-7/) to the client.
 
-In the file ./config/container.php you can find the application dependencies.
+In the file `./config/container.php` you can find the application dependencies.
 Usually you will need to add your own dependencies in the Pipeline and Handlers section, but you can add or update anything else.
 
 ### Pipeline
