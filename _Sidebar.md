@@ -22,7 +22,16 @@
 
 ### Bundled middlewares
 
-* Coming soon
+* [ErrorHandlerMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/ErrorHandlerMiddleware)
+* [TrailingSlashMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/TrailingSlashMiddleware)
+* [ApiMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/ApiMiddleware)
+* [BodyParserMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/BodyParserMiddleware)
+* [RouteMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/RouteMiddleware)
+* [ImplicitHeadMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/ImplicitHeadMiddleware)
+* [ImplicitOptionsMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/ImplicitOptionsMiddleware)
+* [MethodNotAllowedMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/MethodNotAllowedMiddleware)
+* [DispatchMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/DispatchMiddleware)
+* [NotFoundHandlerMiddleware](https://github.com/borschphp/borsch-skeleton/wiki/NotFoundHandlerMiddleware)
 
 ### Recipes
 
