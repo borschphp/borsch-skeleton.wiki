@@ -35,7 +35,9 @@
 
 ### Recipes
 
-* Coming soon
+* [Enabling CORS](https://github.com/borschphp/borsch-skeleton/wiki/CORS)
+* [Using PDO](https://github.com/borschphp/borsch-skeleton/wiki/PDO)
+* [Using Eloquent](https://github.com/borschphp/borsch-skeleton/wiki/Eloquent)
 
 ### Contributing
 
