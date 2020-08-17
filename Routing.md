@@ -135,17 +135,16 @@ $this->name = sprintf(
 
 ### Groups
 
-Currently, there is no grouping option, so it is **not possible** to do this:
+To group routes under the same path prefix, use the `group` method.  
+You must provide a `callable`, where the first parameter is an instance of `ApplicationInterface`.
 
 ```php
-$app->group('/order', function (App $group) {
-    $group->map(['GET', 'DELETE', 'PATCH', 'PUT'], '/', OrderHandler::class);
-    $group->patch('/patched', OrderPatchedHandler::class);
+$this->app->group('/grouped/path', function (App $app) {
+    $app->group('/to', function (App $app) {
+        $app->get('/get', TestHandler::class); // https://example.com/grouped/path/to/get
+    });
 });
 ```
-
-Instead, create a route for each route you wanted to group.  
-You can use the `$app->match` method to group many HTTP methods under the same handler.
 
 ### Middlewares
 
